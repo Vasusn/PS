@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "459015707491",
+    "project_id": "prithvi-sahay-21569",
+    "storage_bucket": "prithvi-sahay-21569.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459015707491:android:dd82d83a5f1604c4f91156",
+        "android_client_info": {
+          "package_name": "com.example.prithvi_sahay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4h9Gf4dSwdCRdvmldnIIbt1xWgguZ0j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,1300 @@
+{
+  "@@locale": "en",
+  
+  "appTitle": "Prithvi Sahay",
+  "@appTitle": {
+    "description": "The application title"
+  },
+  
+  "appTagline": "Growing Together for Tomorrow",
+  "@appTagline": {
+    "description": "Application tagline"
+  },
+  
+  "version": "Version 1.0.0",
+  "@version": {
+    "description": "App version"
+  },
+  
+  "home": "Home",
+  "@home": {
+    "description": "Home tab label"
+  },
+  
+  "crops": "Crops",
+  "@crops": {
+    "description": "Crops tab label"
+  },
+  
+  "weather": "Weather",
+  "@weather": {
+    "description": "Weather tab label"
+  },
+  
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile tab label"
+  },
+  
+  "goodMorning": "Good Morning!",
+  "@goodMorning": {
+    "description": "Morning greeting"
+  },
+  
+  "welcomeToDashboard": "Welcome to your farm dashboard",
+  "@welcomeToDashboard": {
+    "description": "Welcome message on dashboard"
+  },
+  
+  "quickStats": "Quick Stats",
+  "@quickStats": {
+    "description": "Quick stats section heading"
+  },
+  
+  "activeCrops": "Active Crops",
+  "@activeCrops": {
+    "description": "Active crops label"
+  },
+  
+  "irrigation": "Irrigation",
+  "@irrigation": {
+    "description": "Irrigation label"
+  },
+  
+  "temperature": "Temperature",
+  "@temperature": {
+    "description": "Temperature label"
+  },
+  
+  "harvest": "Harvest",
+  "@harvest": {
+    "description": "Harvest label"
+  },
+  
+  "on": "On",
+  "@on": {
+    "description": "On status"
+  },
+  
+  "recentActivities": "Recent Activities",
+  "@recentActivities": {
+    "description": "Recent activities heading"
+  },
+  
+  "irrigationCompleted": "Irrigation Completed",
+  "@irrigationCompleted": {
+    "description": "Irrigation completed activity"
+  },
+  
+  "fieldAHoursAgo": "Field A - 2 hours ago",
+  "@fieldAHoursAgo": {
+    "description": "Field activity time"
+  },
+  
+  "weatherAlert": "Weather Alert",
+  "@weatherAlert": {
+    "description": "Weather alert activity"
+  },
+  
+  "heavyRainExpected": "Heavy rain expected tomorrow",
+  "@heavyRainExpected": {
+    "description": "Weather alert message"
+  },
+  
+  "fertilizerScheduled": "Fertilizer Scheduled",
+  "@fertilizerScheduled": {
+    "description": "Fertilizer scheduled activity"
+  },
+  
+  "fieldBTomorrow": "Field B - Tomorrow at 8:00 AM",
+  "@fieldBTomorrow": {
+    "description": "Scheduled activity time"
+  },
+  
+  "cropsManagement": "Crops Management",
+  "@cropsManagement": {
+    "description": "Crops management heading"
+  },
+  
+  "comingSoon": "Coming soon...",
+  "@comingSoon": {
+    "description": "Coming soon message"
+  },
+  
+  "weatherForecast": "Weather Forecast",
+  "@weatherForecast": {
+    "description": "Weather forecast heading"
+  },
+  
+  "farmerName": "Farmer Name",
+  "@farmerName": {
+    "description": "Default farmer name"
+  },
+  
+  "farmerEmail": "farmer@example.com",
+  "@farmerEmail": {
+    "description": "Default farmer email"
+  },
+  
+  "verifiedFarmer": "Verified Farmer",
+  "@verifiedFarmer": {
+    "description": "Verified farmer badge"
+  },
+  
+  "accountSettings": "Account Settings",
+  "@accountSettings": {
+    "description": "Account settings section"
+  },
+  
+  "editProfile": "Edit Profile",
+  "@editProfile": {
+    "description": "Edit profile option"
+  },
+  
+  "updatePersonalInfo": "Update your personal information",
+  "@updatePersonalInfo": {
+    "description": "Edit profile subtitle"
+  },
+  
+  "myFarmDetails": "My Farm Details",
+  "@myFarmDetails": {
+    "description": "Farm details option"
+  },
+  
+  "manageFarmInfo": "Manage your farm information",
+  "@manageFarmInfo": {
+    "description": "Farm details subtitle"
+  },
+  
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications option"
+  },
+  
+  "manageNotificationPrefs": "Manage notification preferences",
+  "@manageNotificationPrefs": {
+    "description": "Notifications subtitle"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language option"
+  },
+  
+  "changeAppLanguage": "Change app language",
+  "@changeAppLanguage": {
+    "description": "Language subtitle"
+  },
+  
+  "resources": "Resources",
+  "@resources": {
+    "description": "Resources section heading"
+  },
+  
+  "helpSupport": "Help & Support",
+  "@helpSupport": {
+    "description": "Help & support option"
+  },
+  
+  "getHelpSupport": "Get help and support",
+  "@getHelpSupport": {
+    "description": "Help & support subtitle"
+  },
+  
+  "aboutApp": "About Prithvi Sahay",
+  "@aboutApp": {
+    "description": "About option"
+  },
+  
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy option"
+  },
+  
+  "readPrivacyPolicy": "Read our privacy policy",
+  "@readPrivacyPolicy": {
+    "description": "Privacy policy subtitle"
+  },
+  
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button"
+  },
+  
+  "logoutConfirm": "Are you sure you want to logout?",
+  "@logoutConfirm": {
+    "description": "Logout confirmation message"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  
+  "farmDetailsComingSoon": "Farm Details coming soon!",
+  "@farmDetailsComingSoon": {
+    "description": "Farm details coming soon message"
+  },
+  
+  "notificationsComingSoon": "Notifications coming soon!",
+  "@notificationsComingSoon": {
+    "description": "Notifications coming soon message"
+  },
+  
+  "languageSettingsComingSoon": "Language settings coming soon!",
+  "@languageSettingsComingSoon": {
+    "description": "Language settings coming soon message"
+  },
+  
+  "helpSupportComingSoon": "Help & Support coming soon!",
+  "@helpSupportComingSoon": {
+    "description": "Help support coming soon message"
+  },
+  
+  "aboutComingSoon": "About coming soon!",
+  "@aboutComingSoon": {
+    "description": "About coming soon message"
+  },
+  
+  "privacyPolicyComingSoon": "Privacy Policy coming soon!",
+  "@privacyPolicyComingSoon": {
+    "description": "Privacy policy coming soon message"
+  },
+  
+  "logoutFunctionalityComingSoon": "Logout functionality coming soon!",
+  "@logoutFunctionalityComingSoon": {
+    "description": "Logout functionality coming soon message"
+  },
+  
+  "loggedOutSuccessfully": "Logged out successfully",
+  "@loggedOutSuccessfully": {
+    "description": "Successful logout message"
+  },
+  
+  "welcomeBack": "Welcome Back",
+  "@welcomeBack": {
+    "description": "Welcome back message"
+  },
+  
+  "loginToAccount": "Login to your farm account",
+  "@loginToAccount": {
+    "description": "Login subtitle"
+  },
+  
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "enterEmail": "Enter your email",
+  "@enterEmail": {
+    "description": "Email field hint"
+  },
+  
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "enterPassword": "Enter your password",
+  "@enterPassword": {
+    "description": "Password field hint"
+  },
+  
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password button"
+  },
+  
+  "login": "Login",
+  "@login": {
+    "description": "Login button"
+  },
+  
+  "noAccount": "Don't have an account? ",
+  "@noAccount": {
+    "description": "No account message"
+  },
+  
+  "signUp": "Sign Up",
+  "@signUp": {
+    "description": "Sign up button"
+  },
+  
+  "pleaseEnterEmail": "Please enter your email",
+  "@pleaseEnterEmail": {
+    "description": "Email validation message"
+  },
+  
+  "pleaseEnterValidEmail": "Please enter a valid email",
+  "@pleaseEnterValidEmail": {
+    "description": "Valid email validation message"
+  },
+  
+  "pleaseEnterPassword": "Please enter your password",
+  "@pleaseEnterPassword": {
+    "description": "Password validation message"
+  },
+  
+  "passwordMinLength": "Password must be at least 6 characters",
+  "@passwordMinLength": {
+    "description": "Password minimum length validation"
+  },
+  
+  "createAccount": "Create Account",
+  "@createAccount": {
+    "description": "Create account heading"
+  },
+  
+  "joinCommunity": "Join our farming community",
+  "@joinCommunity": {
+    "description": "Join community subtitle"
+  },
+  
+  "fullName": "Full Name",
+  "@fullName": {
+    "description": "Full name field label"
+  },
+  
+  "enterFullName": "Enter your full name",
+  "@enterFullName": {
+    "description": "Full name field hint"
+  },
+  
+  "pleaseEnterName": "Please enter your name",
+  "@pleaseEnterName": {
+    "description": "Name validation message"
+  },
+  
+  "nameMinLength": "Name must be at least 3 characters",
+  "@nameMinLength": {
+    "description": "Name minimum length validation"
+  },
+  
+  "createPassword": "Create a password",
+  "@createPassword": {
+    "description": "Create password hint"
+  },
+  
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  
+  "reEnterPassword": "Re-enter your password",
+  "@reEnterPassword": {
+    "description": "Re-enter password hint"
+  },
+  
+  "pleaseConfirmPassword": "Please confirm your password",
+  "@pleaseConfirmPassword": {
+    "description": "Confirm password validation"
+  },
+  
+  "passwordsNotMatch": "Passwords do not match",
+  "@passwordsNotMatch": {
+    "description": "Passwords mismatch validation"
+  },
+  
+  "haveAccount": "Already have an account? ",
+  "@haveAccount": {
+    "description": "Have account message"
+  },
+  
+  "forgotPasswordTitle": "Forgot Password?",
+  "@forgotPasswordTitle": {
+    "description": "Forgot password heading"
+  },
+  
+  "helpYou": "Don't worry, we'll help you",
+  "@helpYou": {
+    "description": "Help message"
+  },
+  
+  "enterEmailAddress": "Enter your email address",
+  "@enterEmailAddress": {
+    "description": "Enter email heading"
+  },
+  
+  "sendResetLink": "We will send you a password reset link",
+  "@sendResetLink": {
+    "description": "Send reset link message"
+  },
+  
+  "sendResetLinkButton": "Send Reset Link",
+  "@sendResetLinkButton": {
+    "description": "Send reset link button"
+  },
+  
+  "backToLogin": "Back to Login",
+  "@backToLogin": {
+    "description": "Back to login button"
+  },
+  
+  "resetLinkSent": "Password reset link sent to your email!",
+  "@resetLinkSent": {
+    "description": "Reset link sent message"
+  },
+  
+  "personalInformation": "Personal Information",
+  "@personalInformation": {
+    "description": "Personal information section"
+  },
+  
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number field label"
+  },
+  
+  "enterPhoneNumber": "Enter your phone number",
+  "@enterPhoneNumber": {
+    "description": "Phone number hint"
+  },
+  
+  "pleaseEnterPhone": "Please enter your phone number",
+  "@pleaseEnterPhone": {
+    "description": "Phone validation message"
+  },
+  
+  "gender": "Gender",
+  "@gender": {
+    "description": "Gender field label"
+  },
+  
+  "male": "Male",
+  "@male": {
+    "description": "Male option"
+  },
+  
+  "female": "Female",
+  "@female": {
+    "description": "Female option"
+  },
+  
+  "other": "Other",
+  "@other": {
+    "description": "Other gender option"
+  },
+  
+  "addressInformation": "Address Information",
+  "@addressInformation": {
+    "description": "Address information section"
+  },
+  
+  "address": "Address",
+  "@address": {
+    "description": "Address field label"
+  },
+  
+  "enterAddress": "Enter your address",
+  "@enterAddress": {
+    "description": "Address hint"
+  },
+  
+  "pleaseEnterAddress": "Please enter your address",
+  "@pleaseEnterAddress": {
+    "description": "Address validation"
+  },
+  
+  "city": "City",
+  "@city": {
+    "description": "City field label"
+  },
+  
+  "enterCity": "Enter your city",
+  "@enterCity": {
+    "description": "City hint"
+  },
+  
+  "pleaseEnterCity": "Please enter your city",
+  "@pleaseEnterCity": {
+    "description": "City validation"
+  },
+  
+  "state": "State",
+  "@state": {
+    "description": "State field label"
+  },
+  
+  "pincode": "Pincode",
+  "@pincode": {
+    "description": "Pincode field label"
+  },
+  
+  "required": "Required",
+  "@required": {
+    "description": "Required field validation"
+  },
+  
+  "invalid": "Invalid",
+  "@invalid": {
+    "description": "Invalid field validation"
+  },
+  
+  "saveChanges": "Save Changes",
+  "@saveChanges": {
+    "description": "Save changes button"
+  },
+  
+  "profileUpdated": "Profile updated successfully!",
+  "@profileUpdated": {
+    "description": "Profile updated message"
+  },
+  
+  "changeProfilePhoto": "Change Profile Photo",
+  "@changeProfilePhoto": {
+    "description": "Change photo button"
+  },
+  
+  "changePhotoComingSoon": "Change photo coming soon!",
+  "@changePhotoComingSoon": {
+    "description": "Change photo coming soon message"
+  },
+  
+  "defaultFarmerName": "Farmer Name",
+  "@defaultFarmerName": {
+    "description": "Default farmer name placeholder"
+  },
+  
+  "defaultFarmerEmail": "farmer@example.com",
+  "@defaultFarmerEmail": {
+    "description": "Default farmer email placeholder"
+  },
+  
+  "defaultPhone": "+91 9876543210",
+  "@defaultPhone": {
+    "description": "Default phone number placeholder"
+  },
+  
+  "defaultAddress": "123 Farm Street",
+  "@defaultAddress": {
+    "description": "Default address placeholder"
+  },
+  
+  "defaultCity": "Mumbai",
+  "@defaultCity": {
+    "description": "Default city placeholder"
+  },
+  
+  "defaultState": "Maharashtra",
+  "@defaultState": {
+    "description": "Default state placeholder"
+  },
+  
+  "defaultPincode": "400001",
+  "@defaultPincode": {
+    "description": "Default pincode placeholder"
+  },
+  
+  "languageChangedTo": "Language changed to {languageName}",
+  "@languageChangedTo": {
+    "description": "Language changed confirmation message",
+    "placeholders": {
+      "languageName": {
+        "type": "String",
+        "example": "English"
+      }
+    }
+  },
+  
+  "english": "English",
+  "@english": {
+    "description": "English language name"
+  },
+  
+  "gujarati": "Gujarati",
+  "@gujarati": {
+    "description": "Gujarati language name"
+  },
+  
+  "hindi": "Hindi",
+  "@hindi": {
+    "description": "Hindi language name"
+  },
+  
+  "englishNative": "English",
+  "@englishNative": {
+    "description": "English in native script"
+  },
+  
+  "gujaratiNative": "ગુજરાતી",
+  "@gujaratiNative": {
+    "description": "Gujarati in native script"
+  },
+  
+  "hindiNative": "हिंदी",
+  "@hindiNative": {
+    "description": "Hindi in native script"
+  },
+  
+  "aiAssistant": "AI Assistant",
+  "@aiAssistant": {
+    "description": "AI Assistant title"
+  },
+  
+  "farmingAssistant": "Farming Assistant",
+  "@farmingAssistant": {
+    "description": "Farming assistant subtitle"
+  },
+  
+  "askMeAnything": "Ask me anything about farming...",
+  "@askMeAnything": {
+    "description": "Chat input placeholder"
+  },
+  
+  "typeYourMessage": "Type your message",
+  "@typeYourMessage": {
+    "description": "Input hint text"
+  },
+  
+  "chatWelcomeMessage": "Hello! I'm your farming assistant. How can I help you today?",
+  "@chatWelcomeMessage": {
+    "description": "Welcome message from AI"
+  },
+  
+  "sampleQuestion1": "What's the best time to plant wheat?",
+  "@sampleQuestion1": {
+    "description": "Sample user question 1"
+  },
+  
+  "sampleAnswer1": "The best time to plant wheat is typically in late October to early November in most regions of India. This allows the crop to benefit from cool weather during germination.",
+  "@sampleAnswer1": {
+    "description": "Sample AI answer 1"
+  },
+  
+  "sampleQuestion2": "How often should I irrigate my crops?",
+  "@sampleQuestion2": {
+    "description": "Sample user question 2"
+  },
+  
+  "sampleAnswer2": "Irrigation frequency depends on your crop type, soil, and weather. Generally, most crops need watering every 7-10 days. Monitor soil moisture and adjust accordingly.",
+  "@sampleAnswer2": {
+    "description": "Sample AI answer 2"
+  },
+  
+  "currentLocation": "Current Location",
+  "@currentLocation": {
+    "description": "Current location button text"
+  },
+  
+  "findLocation": "Find Location",
+  "@findLocation": {
+    "description": "Find location button text"
+  },
+  
+  "searchLocation": "Search Location",
+  "@searchLocation": {
+    "description": "Search location dialog title"
+  },
+  
+  "enterCityName": "Enter city name",
+  "@enterCityName": {
+    "description": "Search location input hint"
+  },
+  
+  "search": "Search",
+  "@search": {
+    "description": "Search button text"
+  },
+  
+  "pleaseEnterLocation": "Please enter a location",
+  "@pleaseEnterLocation": {
+    "description": "Location validation message"
+  },
+  
+  "fetchingWeather": "Fetching weather data...",
+  "@fetchingWeather": {
+    "description": "Fetching weather loading message"
+  },
+  
+  "humidity": "Humidity",
+  "@humidity": {
+    "description": "Humidity label"
+  },
+  
+  "windSpeed": "Wind Speed",
+  "@windSpeed": {
+    "description": "Wind speed label"
+  },
+  
+  "feelsLike": "Feels Like",
+  "@feelsLike": {
+    "description": "Feels like temperature label"
+  },
+  
+  "pressure": "Pressure",
+  "@pressure": {
+    "description": "Pressure label"
+  },
+  
+  "visibility": "Visibility",
+  "@visibility": {
+    "description": "Visibility label"
+  },
+  
+  "sunrise": "Sunrise",
+  "@sunrise": {
+    "description": "Sunrise label"
+  },
+  
+  "sunset": "Sunset",
+  "@sunset": {
+    "description": "Sunset label"
+  },
+  
+  "forecast": "5-Day Forecast",
+  "@forecast": {
+    "description": "Forecast section title"
+  },
+  
+  "errorLoadingWeather": "Error loading weather data",
+  "@errorLoadingWeather": {
+    "description": "Error message for weather loading"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  
+  "locationPermissionRequired": "Location Permission Required",
+  "@locationPermissionRequired": {
+    "description": "Dialog title for location permission request"
+  },
+  
+  "locationPermissionDescription": "This app needs location permission to show weather information for your current location. You can also view weather by reading location from the text file.",
+  "@locationPermissionDescription": {
+    "description": "Dialog description for location permission request"
+  },
+  
+  "grantPermission": "Grant Permission",
+  "@grantPermission": {
+    "description": "Button text to grant location permission"
+  },
+  
+  "locationPermissionDenied": "Location Permission Denied",
+  "@locationPermissionDenied": {
+    "description": "Dialog title for permanently denied location permission"
+  },
+  
+  "locationPermissionDeniedDescription": "Location permission is permanently denied. Please enable it in app settings to use current location. You can still view weather using the file location.",
+  "@locationPermissionDeniedDescription": {
+    "description": "Dialog description for permanently denied location permission"
+  },
+  
+  "openSettings": "Open Settings",
+  "@openSettings": {
+    "description": "Button text to open app settings"
+  },
+  
+  "locationError": "Location Error",
+  "@locationError": {
+    "description": "Error label for location issues"
+  },
+  
+  "tryFindLocation": "Try using 'Find Location' instead.",
+  "@tryFindLocation": {
+    "description": "Suggestion to use Find Location"
+  },
+  
+  "fetchWeatherFailed": "Failed to fetch weather for '{location}':",
+  "@fetchWeatherFailed": {
+    "description": "Error message for failed weather fetch",
+    "placeholders": {
+      "location": {
+        "type": "String",
+        "example": "Mumbai"
+      }
+    }
+  },
+  
+  "weatherInformation": "Weather Information",
+  "@weatherInformation": {
+    "description": "Weather info section title"
+  },
+  
+  "weatherDescription": "Get real-time weather updates for your location or any city",
+  "@weatherDescription": {
+    "description": "Weather info section subtitle"
+  },
+  
+  "useCurrentLocation": "Use Current Location",
+  "@useCurrentLocation": {
+    "description": "Button text to use current location"
+  },
+  
+  "somethingWentWrong": "Oops! Something went wrong",
+  "@somethingWentWrong": {
+    "description": "Generic error message"
+  },
+  
+  "min": "Min",
+  "@min": {
+    "description": "Minimum temperature label"
+  },
+  
+  "max": "Max",
+  "@max": {
+    "description": "Maximum temperature label"
+  },
+  
+  "weatherDetails": "Weather Details",
+  "@weatherDetails": {
+    "description": "Weather details section title"
+  },
+  
+  "fiveDayForecast": "5-Day Forecast",
+  "@fiveDayForecast": {
+    "description": "5-day forecast section title"
+  },
+  
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section heading"
+  },
+  
+  "cropHealthMonitor": "Crop Health Monitor",
+  "@cropHealthMonitor": {
+    "description": "Crop health monitor action title"
+  },
+  
+  "scanIdentifyPlants": "Scan & identify plants",
+  "@scanIdentifyPlants": {
+    "description": "Crop health monitor subtitle"
+  },
+  
+  "liveCameraFeed": "Live Camera Feed",
+  "@liveCameraFeed": {
+    "description": "Live camera feed action title"
+  },
+  
+  "realtimeFieldMonitoring": "Real-time field monitoring",
+  "@realtimeFieldMonitoring": {
+    "description": "Live camera feed subtitle"
+  },
+  
+  "scheduleTasks": "Schedule Tasks",
+  "@scheduleTasks": {
+    "description": "Schedule tasks action title"
+  },
+  
+  "irrigationPesticideTiming": "Irrigation & pesticide timing",
+  "@irrigationPesticideTiming": {
+    "description": "Schedule tasks subtitle"
+  },
+  
+  "controlDevices": "Control Devices",
+  "@controlDevices": {
+    "description": "Control devices action title"
+  },
+  
+  "switchIrrigationPumps": "Switch on/off irrigation pumps, etc.",
+  "@switchIrrigationPumps": {
+    "description": "Control devices subtitle"
+  },
+  
+  "analyticsReports": "Analytics & Reports",
+  "@analyticsReports": {
+    "description": "Analytics and reports action title"
+  },
+  
+  "moistureYieldPatterns": "Moisture, yield, and patterns",
+  "@moistureYieldPatterns": {
+    "description": "Analytics and reports subtitle"
+  },
+  
+  "animalDetectionAlerts": "Animal Detection Alerts",
+  "@animalDetectionAlerts": {
+    "description": "Animal detection alerts action title"
+  },
+  
+  "realtimeNotifications": "Real-time notifications",
+  "@realtimeNotifications": {
+    "description": "Animal detection alerts subtitle"
+  },
+  
+  "communityForum": "Community Forum",
+  "@communityForum": {
+    "description": "Community forum action title"
+  },
+  
+  "farmersShareConnect": "Farmers share and connect",
+  "@farmersShareConnect": {
+    "description": "Community forum subtitle"
+  },
+  
+  "clearChat": "Clear Chat",
+  "@clearChat": {
+    "description": "Clear chat option"
+  },
+  
+  "resetChat": "Reset Chat",
+  "@resetChat": {
+    "description": "Reset chat option"
+  },
+  
+  "aboutAssistant": "About AI Assistant",
+  "@aboutAssistant": {
+    "description": "About assistant option"
+  },
+  
+  "clearChatConfirm": "Are you sure you want to clear all messages?",
+  "@clearChatConfirm": {
+    "description": "Clear chat confirmation message"
+  },
+  
+  "clear": "Clear",
+  "@clear": {
+    "description": "Clear button"
+  },
+  
+  "aboutAssistantDescription": "This AI assistant is designed to help farmers with:\n\n• Crop cultivation advice\n• Pest and disease management\n• Irrigation and water management\n• Soil health tips\n• Weather-based recommendations\n• Government schemes information\n• Sustainable farming practices\n\nSupported languages: English, Hindi, Gujarati\n\nPowered by Google Gemini AI",
+  "@aboutAssistantDescription": {
+    "description": "About assistant detailed description"
+  },
+  
+  "voiceControl": "Voice Control",
+  "@voiceControl": {
+    "description": "Voice control tooltip"
+  },
+  
+  "listening": "Listening...",
+  "@listening": {
+    "description": "Listening indicator text"
+  },
+  
+  "thinking": "Thinking...",
+  "@thinking": {
+    "description": "AI thinking indicator"
+  },
+  
+  "suggestion1": "Best time to plant wheat?",
+  "@suggestion1": {
+    "description": "Suggestion chip 1"
+  },
+  
+  "suggestion2": "How to manage pests?",
+  "@suggestion2": {
+    "description": "Suggestion chip 2"
+  },
+  
+  "suggestion3": "Irrigation tips",
+  "@suggestion3": {
+    "description": "Suggestion chip 3"
+  },
+  
+  "errorInitializingAI": "Error Initializing AI",
+  "@errorInitializingAI": {
+    "description": "AI initialization error title"
+  },
+
+  "scheduleTasks": "Schedule Tasks",
+  "@scheduleTasks": {
+    "description": "Schedule tasks screen title"
+  },
+
+  "automateIrrigationCropCare": "Automate your irrigation and crop care",
+  "@automateIrrigationCropCare": {
+    "description": "Schedule tasks subtitle"
+  },
+
+  "calendarView": "Calendar View",
+  "@calendarView": {
+    "description": "Calendar view screen title"
+  },
+
+  "addSchedule": "Add Schedule",
+  "@addSchedule": {
+    "description": "Add schedule button text"
+  },
+
+  "addNewTask": "Add New Task",
+  "@addNewTask": {
+    "description": "Add new task dialog title"
+  },
+
+  "editTask": "Edit Task",
+  "@editTask": {
+    "description": "Edit task dialog title"
+  },
+
+  "taskTitle": "Task Title",
+  "@taskTitle": {
+    "description": "Task title label"
+  },
+
+  "taskTitleHint": "e.g., Morning Irrigation",
+  "@taskTitleHint": {
+    "description": "Task title hint text"
+  },
+
+  "taskTitleRequired": "Please enter a task title",
+  "@taskTitleRequired": {
+    "description": "Task title validation error"
+  },
+
+  "taskType": "Task Type",
+  "@taskType": {
+    "description": "Task type label"
+  },
+
+  "irrigation": "Irrigation",
+  "@irrigation": {
+    "description": "Irrigation task type"
+  },
+
+  "pesticide": "Pesticide",
+  "@pesticide": {
+    "description": "Pesticide task type"
+  },
+
+  "fertilizer": "Fertilizer",
+  "@fertilizer": {
+    "description": "Fertilizer task type"
+  },
+
+  "date": "Date",
+  "@date": {
+    "description": "Date label"
+  },
+
+  "time": "Time",
+  "@time": {
+    "description": "Time label"
+  },
+
+  "frequency": "Frequency",
+  "@frequency": {
+    "description": "Frequency label"
+  },
+
+  "daily": "Daily",
+  "@daily": {
+    "description": "Daily frequency"
+  },
+
+  "weekly": "Weekly",
+  "@weekly": {
+    "description": "Weekly frequency"
+  },
+
+  "custom": "Custom",
+  "@custom": {
+    "description": "Custom frequency"
+  },
+
+  "recurringTask": "Recurring Task",
+  "@recurringTask": {
+    "description": "Recurring task label"
+  },
+
+  "taskWillRepeatAutomatically": "Task will repeat automatically",
+  "@taskWillRepeatAutomatically": {
+    "description": "Recurring task description"
+  },
+
+  "enableTask": "Enable Task",
+  "@enableTask": {
+    "description": "Enable task label"
+  },
+
+  "taskWillBeActive": "Task will be active",
+  "@taskWillBeActive": {
+    "description": "Enable task description"
+  },
+
+  "notesOptional": "Notes (Optional)",
+  "@notesOptional": {
+    "description": "Notes field label"
+  },
+
+  "addNotesHint": "Add any additional notes...",
+  "@addNotesHint": {
+    "description": "Notes field hint"
+  },
+
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+
+  "createTask": "Create Task",
+  "@createTask": {
+    "description": "Create task button text"
+  },
+
+  "updateTask": "Update Task",
+  "@updateTask": {
+    "description": "Update task button text"
+  },
+
+  "deleteTask": "Delete Task",
+  "@deleteTask": {
+    "description": "Delete task dialog title"
+  },
+
+  "deleteTaskConfirmation": "Are you sure you want to delete \"{taskTitle}\"?",
+  "@deleteTaskConfirmation": {
+    "description": "Delete task confirmation message",
+    "placeholders": {
+      "taskTitle": {
+        "type": "String"
+      }
+    }
+  },
+
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+
+  "taskCreatedSuccess": "{taskTitle} created successfully",
+  "@taskCreatedSuccess": {
+    "description": "Task created success message",
+    "placeholders": {
+      "taskTitle": {
+        "type": "String"
+      }
+    }
+  },
+
+  "taskUpdatedSuccess": "{taskTitle} updated successfully",
+  "@taskUpdatedSuccess": {
+    "description": "Task updated success message",
+    "placeholders": {
+      "taskTitle": {
+        "type": "String"
+      }
+    }
+  },
+
+  "taskDeleted": "{taskTitle} deleted",
+  "@taskDeleted": {
+    "description": "Task deleted message",
+    "placeholders": {
+      "taskTitle": {
+        "type": "String"
+      }
+    }
+  },
+
+  "nextScheduledTask": "Next Scheduled Task",
+  "@nextScheduledTask": {
+    "description": "Next scheduled task card title"
+  },
+
+  "upcoming": "Upcoming",
+  "@upcoming": {
+    "description": "Upcoming status"
+  },
+
+  "pending": "Pending",
+  "@pending": {
+    "description": "Pending status"
+  },
+
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed status"
+  },
+
+  "skipped": "Skipped",
+  "@skipped": {
+    "description": "Skipped status"
+  },
+
+  "smartControls": "Smart Controls",
+  "@smartControls": {
+    "description": "Smart controls section title"
+  },
+
+  "motorOn": "MOTOR ON",
+  "@motorOn": {
+    "description": "Motor on status text"
+  },
+
+  "startMotor": "START MOTOR",
+  "@startMotor": {
+    "description": "Start motor button text"
+  },
+
+  "connected": "Connected",
+  "@connected": {
+    "description": "Connected status"
+  },
+
+  "offline": "Offline",
+  "@offline": {
+    "description": "Offline status"
+  },
+
+  "soilMoisture": "Soil Moisture:",
+  "@soilMoisture": {
+    "description": "Soil moisture label"
+  },
+
+  "weatherSummary": "Weather Summary",
+  "@weatherSummary": {
+    "description": "Weather summary label"
+  },
+
+  "allTasks": "All Tasks",
+  "@allTasks": {
+    "description": "All tasks section title"
+  },
+
+  "tasks": "Tasks",
+  "@tasks": {
+    "description": "Tasks label"
+  },
+
+  "taskCount": "{count} tasks",
+  "@taskCount": {
+    "description": "Task count text",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+  "today": "Today",
+  "@today": {
+    "description": "Today button text"
+  },
+
+  "noTasksScheduled": "No tasks scheduled",
+  "@noTasksScheduled": {
+    "description": "No tasks message"
+  },
+
+  "task": "task",
+  "@task": {
+    "description": "Single task label"
+  },
+
+  "camera": "Camera",
+  "@camera": {
+    "description": "Camera navigation label"
+  },
+
+  "analytics": "Analytics",
+  "@analytics": {
+    "description": "Analytics navigation label"
+  },
+
+  "cameraFeatureComingSoon": "Camera feature coming soon",
+  "@cameraFeatureComingSoon": {
+    "description": "Camera feature placeholder"
+  },
+
+  "analyticsFeatureComingSoon": "Analytics feature coming soon",
+  "@analyticsFeatureComingSoon": {
+    "description": "Analytics feature placeholder"
+  },
+
+  "profileFeatureComingSoon": "Profile feature coming soon",
+  "@profileFeatureComingSoon": {
+    "description": "Profile feature placeholder"
+  }
+}
